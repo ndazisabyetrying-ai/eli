@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Psychology Studies - Learn From Unit 1</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0a3d62;
+            color: #ffd700;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background-color: #082c4a;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        nav {
+            text-align: center;
+            padding: 15px;
+            background-color: #061f33;
+        }
+
+        nav a {
+            color: #ffd700;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 40px;
+            display: none;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        h2 {
+            border-bottom: 2px solid #ffd700;
+            padding-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #082c4a;
+        }
+
+        button {
+            background-color: #ffd700;
+            color: #0a3d62;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Psychology Studies 📚</h1>
+    <p>Learn Psychology From UNIT 1 To Final Unit</p>
+</header>
+
+<nav>
+    <a href="#" onclick="showUnit('unit1')">UNIT 1</a>
+    <a href="#" onclick="showUnit('unit2')">UNIT 2</a>
+    <a href="#" onclick="showUnit('unit3')">UNIT 3</a>
+    <a href="#" onclick="showUnit('unit4')">UNIT 4</a>
+</nav>
+
+<section id="unit1" class="active">
+    <h2>UNIT 1: Introduction to Psychology</h2>
+    <p>Psychology is the scientific study of the mind and behavior. It explores how people think, feel, and act.</p>
+    <ul>
+        <li>History of Psychology</li>
+        <li>Major Perspectives</li>
+        <li>Research Methods</li>
+    </ul>
+</section>
+
+<section id="unit2">
+    <h2>UNIT 2: The Brain and Behavior</h2>
+    <p>This unit explains how the brain controls thoughts, emotions, and actions.</p>
+    <ul>
+        <li>Structure of the Brain</li>
+        <li>Neurons and Nervous System</li>
+        <li>Hormones and Behavior</li>
+    </ul>
+</section>
+
+<section id="unit3">
+    <h2>UNIT 3: Learning and Memory</h2>
+    <p>Learn how humans learn new behaviors and store memories.</p>
+    <ul>
+        <li>Classical Conditioning</li>
+        <li>Operant Conditioning</li>
+        <li>Types of Memory</li>
+    </ul>
+</section>
+
+<section id="unit4">
+    <h2>UNIT 4: Personality and Development</h2>
+    <p>This unit explores personality theories and human development stages.</p>
+    <ul>
+        <li>Freud’s Theory</li>
+        <li>Trait Theories</li>
+        <li>Child Development</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 Psychology Studies | Created by Elijah 🚀</p>
+</footer>
+
+<script>
+    function showUnit(unitId) {
+        const sections = document.querySelectorAll("section");
+        sections.forEach(section => {
+            section.classList.remove("active");
+        });
+
+        document.getElementById(unitId).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
